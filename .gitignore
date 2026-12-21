@@ -1,0 +1,9 @@
+build/
+
+*.o
+*.bin
+*.elf
+*.map
+*.gdb
+
+.vscode/
